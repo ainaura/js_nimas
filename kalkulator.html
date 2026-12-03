@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas Function JavaScript</title>
+</head>
+<body>
+
+    <h2>Aplikasi Function JavaScript</h2>
+
+    <script>
+        // Function Kalkulator
+        function kalkulator(a, operator, b) {
+            if (operator == "+") {
+                return a + b;
+            } else if (operator == "-") {
+                return a - b;
+            } else if (operator == "*") {
+                return a * b;
+            } else if (operator == "/") {
+                if (b == 0) {
+                    return "Tidak bisa dibagi nol!";
+                }
+                return a / b;
+            } else {
+                return "Operator tidak valid!";
+            }
+        }
+
+        // Function Luas Segitiga
+        function luasSegitiga(alas, tinggi) {
+            return 0.5 * alas * tinggi;
+        }
+
+        // Function Keliling Lingkaran
+        function kelilingLingkaran(r) {
+            return 2 * Math.PI * r;
+        }
+
+        // Function Bilangan Prima
+        function bilanganPrima(angka) {
+            if (angka <= 1) {
+                return false;
+            }
+
+            for (let i = 2; i <= Math.sqrt(angka); i++) {
+                if (angka % i == 0) {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        // Menu Utama
+        let pilihan = prompt(
+            "PILIH MENU:\n" +
+            "1. Kalkulator\n" +
+            "2. Luas Segitiga\n" +
+            "3. Keliling Lingkaran\n" +
+            "4. Bilangan Prima"
+        );
+
+        if (pilihan == "1") {
+            let a = Number(prompt("Masukkan angka pertama:"));
+            let operator = prompt("Masukkan operator (+, -, *, /):");
+            let b = Number(prompt("Masukkan angka kedua:"));
+
+            alert("Hasil Kalkulator: " + kalkulator(a, operator, b));
+
+        } else if (pilihan == "2") {
+            let alas = Number(prompt("Masukkan alas segitiga:"));
+            let tinggi = Number(prompt("Masukkan tinggi segitiga:"));
+
+            alert("Luas Segitiga: " + luasSegitiga(alas, tinggi));
+
+        } else if (pilihan == "3") {
+            let r = Number(prompt("Masukkan jari-jari lingkaran:"));
+
+            alert("Keliling Lingkaran: " + kelilingLingkaran(r).toFixed(2));
+
+        } else if (pilihan == "4") {
+            let angka = Number(prompt("Masukkan sebuah angka:"));
+
+            if (bilanganPrima(angka)) {
+                alert(angka + " adalah bilangan prima");
+            } else {
+                alert(angka + " bukan bilangan prima");
+            }
+
+        } else {
+            alert("Pilihan menu tidak tersedia!");
+        }
+    </script>
+
+</body>
+</html>

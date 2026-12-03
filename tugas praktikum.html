@@ -1,0 +1,385 @@
+<!-- //A1 
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n:"));
+
+            for (let i=1; i<=n; i++) {
+                console.log(i);
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //A2
+<html>
+    <body>
+        <script>
+            let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+            let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+
+            if (batasAwal > 0 && batasAwal <= batasAkhir) {
+                for (let i=batasAwal; i<=batasAkhir; i++) {
+                    console.log(i);
+                }
+            } else {
+                alert("Input tidak valid!");
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //A nomor 3 
+<html>
+    <body>
+        <script>
+            let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+            let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+
+            for (let i=batasAwal; i<=batasAkhir; i++) {
+                if (i % 2 != 0) {
+                    console.log(i);
+                }
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //A nomor 4 
+<html>
+    <body>
+        <script>
+            let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+            let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+
+            for (let i=batasAwal; i<=batasAkhir; i++) {
+                if (i % 5 == 0) {
+                    console.log(i);
+                }
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //B1
+<html>
+    <body>
+        <script>
+            let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+            let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+            let jumlah = 0;
+
+            for (let i=batasAwal; i<=batasAkhir; i++) {
+                if (i % 2 != 0) {
+                    jumlah++;
+                }
+            }
+
+            console.log("Jumlah bilangan ganjil = " + jumlah);
+        </script>
+    </body>
+</html> -->
+
+<!-- //B2
+<html>
+    <body>
+        <script>
+            let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+            let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+            let jumlah = 0;
+
+            for (let i=batasAwal; i<=batasAkhir; i++) {
+                if (i % 2 != 0) {
+                    jumlah = jumlah + i;
+                }
+            }
+
+            console.log("Jumlah deret ganjil = " + jumlah);
+        </script>
+    </body>
+</html> -->
+
+<!-- //B3
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan banyak bilangan:"));
+            let jumlah = 0;
+
+            for (let i=1; i<=n; i++) {
+                let angka = parseFloat(prompt("Masukkan bilangan ke-" + i));
+                jumlah = jumlah + angka;
+            }
+
+            let rataRata = jumlah / n;
+
+            console.log("Jumlah = " + jumlah);
+            console.log("Rata-rata = " + rataRata);
+        </script>
+    </body>
+</html> -->
+
+<!-- //B4 
+<html>
+    <body>
+        <script>
+            let pilihan;
+
+            do {
+                pilihan = parseInt(prompt(
+                    "MENU UTAMA\n" +
+                    "[1] Luas Segitiga\n" +
+                    "[2] Luas Persegi Panjang\n" +
+                    "[3] Exit\n" +
+                    "Masukkan pilihan:"
+                ));
+
+                if (pilihan == 1) {
+                    let alas = parseFloat(prompt("Masukkan alas:"));
+                    let tinggi = parseFloat(prompt("Masukkan tinggi:"));
+
+                    let luas = 0.5 * alas * tinggi;
+
+                    alert("Luas Segitiga = " + luas);
+
+                } else if (pilihan == 2) {
+                    let panjang = parseFloat(prompt("Masukkan panjang:"));
+                    let lebar = parseFloat(prompt("Masukkan lebar:"));
+
+                    let luas = panjang * lebar;
+
+                    alert("Luas Persegi Panjang = " + luas);
+
+                } else if (pilihan == 3) {
+                    alert("Program selesai");
+
+                } else {
+                    alert("Pilihan tidak tersedia!");
+                }
+
+            } while (pilihan != 3);
+        </script>
+    </body>
+</html> -->
+
+<!-- //C1
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n:"));
+            let hasil = 1;
+
+            for (let i=1; i<=n; i++) {
+                hasil = hasil * i;
+            }
+
+            console.log(n + "! = " + hasil);
+        </script>
+    </body>
+</html> -->
+
+<!-- //C2
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n:"));
+            let hasil = 1;
+            let teks = "";
+
+            for (let i=n; i>=1; i--) {
+                hasil = hasil * i;
+                teks = teks + i;
+
+                if (i > 1) {
+                    teks = teks + "*";
+                }
+            }
+
+            console.log(teks + " = " + hasil);
+        </script>
+    </body>
+</html> -->
+
+<!-- //C3
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan banyak bilangan:"));
+            let a = 0;
+            let b = 1;
+
+            for (let i=1; i<=n; i++) {
+                console.log(a);
+
+                let c = a + b;
+                a = b;
+                b = c;
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //C4
+<html>
+    <body>
+        <script>
+            let a = parseInt(prompt("Masukkan bilangan a:"));
+            let b = parseInt(prompt("Masukkan bilangan b:"));
+
+            let x = a;
+            let y = b;
+
+            while (y != 0) {
+                let sisa = x % y;
+                x = y;
+                y = sisa;
+            }
+
+            console.log("FPB = " + x);
+        </script>
+    </body>
+</html> -->
+
+<!-- //C5
+<html>
+    <body>
+        <script>
+            let suara1 = 0;
+            let suara2 = 0;
+            let pilihan;
+
+            do {
+                pilihan = parseInt(prompt(
+                    "KANDIDAT KETUA KELAS\n" +
+                    "[1] Rumana\n" +
+                    "[2] Muhidin\n" +
+                    "[3] Cetak Rekap\n" +
+                    "Masukkan pilihan:"
+                ));
+
+                if (pilihan == 1) {
+                    suara1++;
+                    alert("Suara untuk Rumana berhasil!");
+
+                } else if (pilihan == 2) {
+                    suara2++;
+                    alert("Suara untuk Muhidin berhasil!");
+
+                } else if (pilihan == 3) {
+                    let username = prompt("Masukkan username:");
+                    let password = prompt("Masukkan password:");
+
+                    if (username == "admin" && password == "12345") {
+                        alert(
+                            "HASIL REKAP SUARA\n" +
+                            "Rumana = " + suara1 + "\n" +
+                            "Muhidin = " + suara2
+                        );
+                    } else {
+                        alert("Username atau password salah!");
+                    }
+
+                } else {
+                    alert("Pilihan tidak tersedia!");
+                }
+
+            } while (pilihan != 3);
+        </script>
+    </body>
+</html> -->
+
+<!-- //C6 pola A
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n:"));
+
+            for (let i=1; i<=n; i++) {
+                let pola = "";
+
+                for (let j=1; j<=i; j++) {
+                    pola = pola + "* ";
+                }
+
+                console.log(pola);
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //C6 pola B
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n:"));
+
+            for (let i=1; i<=n; i++) {
+                let pola = "";
+
+                for (let j=1; j<=i; j++) {
+                    if (i == j) {
+                        pola = pola + "* ";
+                    } else {
+                        pola = pola + "0 ";
+                    }
+                }
+
+                console.log(pola);
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //C nomor 6 pola C
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n (ganjil):"));
+
+            if (n % 2 != 0) {
+                for (let i=1; i<=n; i++) {
+                    let pola = "";
+
+                    for (let j=1; j<=n; j++) {
+                        if (j == i || j == n-i+1) {
+                            pola = pola + "* ";
+                        } else {
+                            pola = pola + "0 ";
+                        }
+                    }
+
+                    console.log(pola);
+                }
+            } else {
+                alert("Masukkan bilangan ganjil!");
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- //C nomor 6 pola tambahan
+<html>
+    <body>
+        <script>
+            let n = parseInt(prompt("Masukkan nilai n (minimal 3):"));
+
+            if (n >= 3) {
+                for (let i=1; i<=n; i++) {
+                    let pola = "";
+
+                    for (let j=1; j<=n+2-i; j++) {
+                        pola = pola + "0";
+                    }
+
+                    for (let j=1; j<=2*i-1; j++) {
+                        pola = pola + "*";
+                    }
+
+                    console.log(pola);
+                }
+            } else {
+                alert("Nilai n minimal 3!");
+            }
+        </script>
+    </body>
+</html> -->

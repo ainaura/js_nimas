@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+        // NOMOR 1 - MENGHITUNG NILAI RATA-RATA
+        function rataRata(arr) {
+            let total = 0;
+    
+            for (let i = 0; i < arr.length; i++) {
+                total += arr[i];
+            }
+            return total / arr.length;
+        }
+        const angka1 = prompt("Masukkan angka untuk menghitung rata-rata (pisahkan dengan koma):");
+        const array1 = angka1.split(",").map(Number);
+
+        alert("Rata-rata = " + rataRata(array1));
+
+
+        // NOMOR 2 - MENGURUTKAN ANGKA
+        function urutkanAngka(arr) {
+            return [...arr].sort((a, b) => a - b);
+        }
+
+        const angka2 = prompt("Masukkan angka untuk diurutkan (pisahkan dengan koma):");
+        const array2 = angka2.split(",").map(Number);
+
+        alert("Urutan angka = " + urutkanAngka(array2));
+
+
+        // NOMOR 3 - MENCARI ANGKA TERBESAR
+        function angkaTerbesar(arr) {
+            return Math.max(...arr);
+        }
+
+        const angka3 = prompt("Masukkan angka untuk mencari nilai terbesar (pisahkan dengan koma):");
+        const array3 = angka3.split(",").map(Number);
+
+        alert("Angka terbesar = " + angkaTerbesar(array3));
+
+
+        // NOMOR 4 - DERET FIBONACCI
+        function fibonacci(n) {
+            let arr = [];
+
+            for (let i = 0; i < n; i++) {
+                if (i == 0) {
+                    arr.push(0);
+                } else if (i == 1) {
+                    arr.push(1);
+                } else {
+                    arr.push(arr[i - 1] + arr[i - 2]);
+                }
+            }
+
+            return arr;
+        }
+
+        const n = parseInt(prompt("Masukkan jumlah deret Fibonacci:"));
+
+        alert("Deret Fibonacci = " + fibonacci(n));
+
+    </script>
+</body>
+</html>

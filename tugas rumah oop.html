@@ -1,0 +1,143 @@
+<!-- //nomer 1
+<html>
+    <body>
+        <script>
+            class rekeningBank {
+                constructor(nomorRekening, saldo) {
+                    this.nomorRekening = nomorRekening;
+                    this.saldo = saldo;
+                }
+
+                setorUang(jumlah) {
+                    this.saldo += jumlah;
+                }
+
+                tarikUang(jumlah) {
+                    if (jumlah <= this.saldo) {
+                        this.saldo -= jumlah;
+                    } else {
+                        document.write("Saldo tidak cukup<br>");
+                    }
+                }
+            }
+
+            const rekening1 = new rekeningBank("001", 100000);
+            const rekening2 = new rekeningBank("002", 200000);
+            const rekening3 = new rekeningBank("003", 300000);
+
+            rekening1.setorUang(50000);
+            rekening1.tarikUang(20000);
+
+            rekening2.setorUang(100000);
+            rekening2.tarikUang(50000);
+
+            rekening3.setorUang(50000);
+            rekening3.tarikUang(100000);
+
+            document.write("Rekening 1: " + rekening1.saldo + "<br>");
+            document.write("Rekening 2: " + rekening2.saldo + "<br>");
+            document.write("Rekening 3: " + rekening3.saldo);
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 2
+<html>
+    <body>
+        <script>
+            class Bank {
+                constructor(namaBank, kantorCabang) {
+                    this.namaBank = namaBank;
+                    this.kantorCabang = kantorCabang;
+                }
+
+                tambahCabang(cabang) {
+                    this.kantorCabang.push(cabang);
+                }
+
+                hapusCabang(cabang) {
+                    this.kantorCabang = this.kantorCabang.filter(item => item !== cabang);
+                }
+
+                tampilkanCabang() {
+                    document.write("Bank: " + this.namaBank + "<br>");
+                    document.write("Kantor Cabang: " + this.kantorCabang.join(", "));
+                }
+            }
+
+            const bank1 = new Bank("BCA", ["Cirebon", "Bandung"]);
+
+            bank1.tambahCabang("Jakarta");
+            bank1.hapusCabang("Bandung");
+            bank1.tampilkanCabang();
+        </script>
+    </body>
+</html>-->
+
+<!-- //nomer 4
+<html>
+    <body>
+        <script>
+            class Toko {
+                constructor(namaToko, daftarProduk) {
+                    this.namaToko = namaToko;
+                    this.daftarProduk = daftarProduk;
+                }
+
+                tambahProduk(produk) {
+                    this.daftarProduk.push(produk);
+                }
+
+                hapusProduk(produk) {
+                    this.daftarProduk = this.daftarProduk.filter(item => item !== produk);
+                }
+
+                tampilkanProduk() {
+                    document.write("Nama Toko: " + this.namaToko + "<br>");
+                    document.write("Daftar Produk: " + this.daftarProduk.join(", "));
+                }
+            }
+
+            const toko1 = new Toko("Toko Nimas", ["Baju", "Celana"]);
+
+            toko1.tambahProduk("Sepatu");
+            toko1.tambahProduk("Tas");
+            toko1.hapusProduk("Celana");
+
+            toko1.tampilkanProduk();
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 5
+<html>
+    <body>
+        <script>
+            class Karyawan {
+                constructor(nama, jabatan, gaji) {
+                    this.nama = nama;
+                    this.jabatan = jabatan;
+                    this.gaji = gaji;
+                }
+
+                naikkanGaji(persentase) {
+                    this.gaji += this.gaji * persentase / 100;
+                }
+
+                tampilkanData() {
+                    document.write("Nama: " + this.nama + "<br>");
+                    document.write("Jabatan: " + this.jabatan + "<br>");
+                    document.write("Gaji: Rp" + this.gaji + "<br><br>");
+                }
+            }
+
+            const karyawan1 = new Karyawan("Nimas", "Admin", 3000000);
+            const karyawan2 = new Karyawan("Aina", "Manager", 5000000);
+
+            karyawan1.naikkanGaji(10);
+
+            karyawan1.tampilkanData();
+            karyawan2.tampilkanData();
+        </script>
+    </body>
+</html> -->

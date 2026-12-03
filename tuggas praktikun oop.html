@@ -1,0 +1,133 @@
+<!-- //nomer 1
+<html>
+    <body>
+        <script>
+            class Person {
+                constructor(firstName, lastName, age) {
+                    this.firstName = firstName;
+                    this.lastName = lastName;
+                    this.age = age;
+                }
+
+                showDetails() {
+                    document.write("Nama: " + this.firstName + " " + this.lastName + "<br>");
+                    document.write("Umur: " + this.age + "<br><br>");
+                }
+            }
+
+            const orang1 = new Person("Nimas", "Ayu", 17);
+            const orang2 = new Person("Aina", "Putri", 18);
+
+            orang1.showDetails();
+            orang2.showDetails();
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 2 
+<html>
+    <body>
+        <script>
+            class persegiPanjang {
+                constructor(panjang, lebar) {
+                    this.panjang = panjang;
+                    this.lebar = lebar;
+                }
+
+                luas() {
+                    return this.panjang * this.lebar;
+                }
+
+                keliling() {
+                    return 2 * (this.panjang + this.lebar);
+                }
+            }
+
+            const persegi = new persegiPanjang(10, 5);
+
+            document.write("Luas: " + persegi.luas() + "<br>");
+            document.write("Keliling: " + persegi.keliling());
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 3 
+<html>
+    <body>
+        <script>
+            class Mahasiswa {
+                constructor(nama, nim, jurusan) {
+                    this.nama = nama;
+                    this.nim = nim;
+                    this.jurusan = jurusan;
+                }
+
+                tampilkanData() {
+                    document.write("Nama: " + this.nama + "<br>");
+                    document.write("NIM: " + this.nim + "<br>");
+                    document.write("Jurusan: " + this.jurusan + "<br><br>");
+                }
+            }
+
+            const mhs1 = new Mahasiswa("Nimas", "12345", "RPL");
+            const mhs2 = new Mahasiswa("Aina", "67890", "TKJ");
+
+            mhs1.tampilkanData();
+            mhs2.tampilkanData();
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 4
+<html>
+    <body>
+        <script>
+            class Lingkaran {
+                constructor(jariJari) {
+                    this.jariJari = jariJari;
+                }
+
+                luas() {
+                    return 3.14 * this.jariJari * this.jariJari;
+                }
+
+                keliling() {
+                    return 2 * 3.14 * this.jariJari;
+                }
+            }
+
+            const lingkaran = new Lingkaran(7);
+
+            document.write("Luas: " + lingkaran.luas() + "<br>");
+            document.write("Keliling: " + lingkaran.keliling());
+        </script>
+    </body>
+</html> -->
+
+<!-- //nomer 5
+<html>
+    <body>
+        <script>
+            class Mobil {
+                constructor(merek, tahun, warna) {
+                    this.merek = merek;
+                    this.tahun = tahun;
+                    this.warna = warna;
+                }
+
+                infoMobil() {
+                    document.write("Merek: " + this.merek + "<br>");
+                    document.write("Tahun: " + this.tahun + "<br>");
+                    document.write("Warna: " + this.warna + "<br><br>");
+                }
+            }
+
+            const mobil1 = new Mobil("Toyota", 2022, "Hitam");
+            const mobil2 = new Mobil("Honda", 2023, "Putih");
+
+            mobil1.infoMobil();
+            mobil2.infoMobil();
+        </script>
+    </body>
+</html> -->
+
